@@ -1,0 +1,5 @@
+
+body{padding:0;margin:0;min-height:416px;background:#FFFFFF;}
+#i_topbar{height:44px;position:relative;background-color:#8a8a8a;background: -moz-linear-gradient(100% 100% 90deg, #404040, #8A8A8A);background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#8A8A8A), to(#404040));}
+#i_button{position:absolute;top:6px;left:6px;width:45px;height:30px;background:url(../images/i_button.png);} 
+#i_title{text-align:center;margin-left:45px;color:#FFFFFF;font: bold 20px/44px helvetica,arial,sans-serif;text-shadow:0 -1px 0 rgba(0, 0, 0, 0.6);}

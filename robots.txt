@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cennetsofrasi.net/sitemap.xml
