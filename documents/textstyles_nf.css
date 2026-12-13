@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&display=swap');
 hr { color: #000000}
 div,li,h1,h2,h3,h4,h5,h6,p,form{margin:0;padding:0;}
 body {font: 12px verdana, geneva, arial, helvetica, sans-serif;color:#000000;margin:0px;}
@@ -144,18 +143,12 @@ a.ssmenu:hover{font-size: 10px;color:#833E79;}
 .hidden{display:none;}
 
 /* === Yeni baslik (2026) === */
-:root{--hh:clamp(170px,24vw,460px);--fs:clamp(30px,4.1vw,88px)}
-#topbar{height:var(--hh);
- background:linear-gradient(90deg,rgba(45,8,14,.78) 0%,rgba(45,8,14,.55) 22%,rgba(45,8,14,.18) 36%,rgba(45,8,14,0) 46%),
-  #5a1e24 url(../images/baslik_sofra.jpg) center 62%/cover no-repeat;
+:root{--hh:clamp(150px,33.333vw,460px)}
+#topbar{height:var(--hh);background:#7a2028 url(../images/baslik_sofra.jpg) right 62%/cover no-repeat;
  box-shadow:0 2px 6px rgba(90,30,36,.35);z-index:1}
-@media (max-width:1300px){#topbar{background:linear-gradient(90deg,rgba(45,8,14,.78) 0%,rgba(45,8,14,.55) 22%,rgba(45,8,14,.18) 36%,rgba(45,8,14,0) 46%),
-  #5a1e24 url(../images/baslik_sofra_1200.jpg) center 62%/cover no-repeat}}
-#topbar::before,#topbar::after{position:absolute;left:3%;font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;
- font-weight:700;font-size:var(--fs);line-height:1;color:#fff6e6;letter-spacing:.01em;
- text-shadow:0 2px 2px rgba(25,4,8,.9),0 4px 18px rgba(25,4,8,.75)}
-#topbar::before{content:"Cennet Sofras\0131\2019na";top:50%;transform:translateY(-100%)}
-#topbar::after{content:"Ho\015F  Geldiniz.";top:50%;transform:translateY(8%);color:#ffe3b0}
+@media (max-width:1300px){#topbar{background-image:url(../images/baslik_sofra_1200.jpg)}}
+#topbar::before{content:"";position:absolute;left:0;top:0;height:100%;width:calc(var(--hh)*650/724);
+ background:url(../images/baslik_yazi.webp) left top/100% 100% no-repeat}
 #banner{left:0;z-index:2}
 #banner a{display:block;width:100%;height:var(--hh)}
 #banner img,#edima{display:none}
