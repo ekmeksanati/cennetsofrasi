@@ -143,12 +143,11 @@ a.ssmenu:hover{font-size: 10px;color:#833E79;}
 .hidden{display:none;}
 
 /* === Yeni baslik (2026) === */
-:root{--hh:clamp(150px,33.333vw,460px)}
-#topbar{height:var(--hh);background:#7a2028 url(../images/baslik_sofra.jpg) right 62%/cover no-repeat;
+:root{--hh:clamp(150px,33.33vw,460px)}
+#topbar{height:var(--hh);
+ background:url(../images/baslik_sofra.jpg) center/contain no-repeat,#7a2028 url(../images/baslik_bulanik.jpg) center/cover no-repeat;
  box-shadow:0 2px 6px rgba(90,30,36,.35);z-index:1}
-@media (max-width:1300px){#topbar{background-image:url(../images/baslik_sofra_1200.jpg)}}
-#topbar::before{content:"";position:absolute;left:0;top:0;height:100%;width:calc(var(--hh)*650/724);
- background:url(../images/baslik_yazi.webp) left top/100% 100% no-repeat}
+@media (max-width:1400px){#topbar{background-image:url(../images/baslik_sofra_1200.jpg),url(../images/baslik_bulanik.jpg)}}
 #banner{left:0;z-index:2}
 #banner a{display:block;width:100%;height:var(--hh)}
 #banner img,#edima{display:none}
